@@ -1,7 +1,4 @@
 (() => {
-  const canvas = document.querySelector('#globe');
-  const stage = document.querySelector('.globe-stage');
-  const ctx = canvas.getContext('2d');
   const TAU = Math.PI * 2;
 
   // Simplified coastlines remain available if the detailed map cannot load.
@@ -16,6 +13,11 @@
     [[35,129],[41,135],[45,141],[42,146],[36,141]],
     [[-35,17],[-42,20],[-47,28],[-45,37],[-39,35]]
   ];
+  document.querySelectorAll('.globe-stage').forEach(initGlobe);
+
+  function initGlobe(stage) {
+  const canvas = stage.querySelector('canvas');
+  const ctx = canvas.getContext('2d');
   let worldRings = [];
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const state = { rotY: -0.5, rotX: -0.11, zoom: 1, drag: false, lastX: 0, lastY: 0, targetX: null, targetY: null, velocity: 0.0012 };
@@ -115,5 +117,6 @@
     } catch (error) {
       // The local fallback remains visible if the map dataset is unavailable offline.
     }
+  }
   }
 })();

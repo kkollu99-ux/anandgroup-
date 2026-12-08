@@ -66,9 +66,8 @@ h2 em { font-style: normal; color: var(--orange); }
 .symbol-ring { position: absolute; z-index: 2; border: 1px solid rgba(255,217,174,.28); border-radius: 50%; pointer-events: none; }
 .ring-one { width: 83%; height: 83%; }
 .ring-two { width: 102%; height: 38%; transform: rotate(-31deg); }
-.emblem-card { position: relative; z-index: 3; width: 43%; aspect-ratio: .79; padding: 10px; display: grid; place-items: center; background: #fff; box-shadow: 0 25px 70px rgba(0,0,0,.3); pointer-events: none; }
-.emblem-card img { width: 100%; height: 100%; object-fit: contain; }
-.symbol-caption { position: absolute; z-index: 3; bottom: 12%; color: #ffd2a4; text-align: center; pointer-events: none; }
+.hero-globe.globe-stage { z-index: 3; width: 100%; filter: drop-shadow(0 18px 20px rgba(0, 0, 0, .3)); }
+.symbol-caption { position: absolute; z-index: 4; bottom: 5%; color: #ffd2a4; text-align: center; pointer-events: none; }
 .skyline-band { min-height: 246px; background: linear-gradient(90deg, rgba(9,20,41,.85), rgba(9,20,41,.45)), url('assets/city-skyline.png') center 54% / cover; color: #fff; }
 .skyline-content { min-height: 246px; display: grid; grid-template-columns: 1fr 2fr 1fr; align-items: center; gap: 26px; }
 .skyline-content > span { color: #ffbf72; }
@@ -214,7 +213,6 @@ h2 em { font-style: normal; color: var(--orange); }
   .hero-actions { gap: 20px; }
   .hero-symbol { width: min(100%, 390px); }
   .symbol-caption { font-size: 8px; }
-  .emblem-card { width: 45%; }
   .skyline-band, .skyline-content { min-height: 230px; }
   .skyline-content { display: block; padding-block: 33px; }
   .skyline-content strong { display: block; margin-top: 25px; }
