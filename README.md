@@ -1,9 +1,17 @@
-# Anand Group International — leader portfolio
+# Anand Group International — portfolio concepts
 
-The current website is in [`version-5/`](version-5/). Open [`version-5/index.html`](version-5/index.html) to preview it locally.
+Open [`index.html`](index.html) to browse the five available website versions for Lankalapalli Anand Kumar and Anand Group INTL PVT. LTD.
 
-The site presents Lankalapalli Anand Kumar, Founder and Chairperson of Anand Group INTL PVT. LTD. It includes an interactive particles.js panel, a mouse-controlled globe, and an expandable index of Group ventures.
+| Version | Direction | Folder |
+| --- | --- | --- |
+| 1 | Original globe landing page | [`version-1/`](version-1/) |
+| 3 | Photo-led leadership portfolio | [`version-3/`](version-3/) |
+| 4 | Cinematic particle portfolio | [`version-4/`](version-4/) |
+| 5 | Executive dossier | [`version-5/`](version-5/) |
+| 6 | Content-led Group and leader profile | [`version-6/`](version-6/) |
 
-The portrait is illustrative and is labelled as a placeholder. Replace `version-5/assets/leader-portrait.png` with the official photograph before public launch.
+Version 2 was removed during design review. Version 6 uses the supplied Anand Group Corporate Profile 2026 and leader biography, including the Group emblem, venture descriptions, vision, mission, and leadership philosophy.
 
-The GitHub Pages workflow publishes only `version-5/` from the `main` branch. In the repository's **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**.
+The leader portraits in these concepts are illustrative placeholders. Replace them with an official photograph before treating a version as a final corporate site.
+
+The GitHub Pages workflow publishes the collection and every version from `main` using GitHub Actions.

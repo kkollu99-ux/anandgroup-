@@ -25,10 +25,15 @@ jobs:
         uses: actions/checkout@v6
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Upload portfolio
+      - name: Assemble portfolio site
+        run: |
+          mkdir -p _site
+          cp index.html gallery.css _site/
+          cp -R version-1 version-3 version-4 version-5 version-6 _site/
+      - name: Upload all portfolio versions
         uses: actions/upload-pages-artifact@v4
         with:
-          path: version-5
+          path: _site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
