@@ -10,7 +10,7 @@ Open [`index.html`](index.html) to browse the five available website versions fo
 | 5 | Executive dossier | [`version-5/`](version-5/) |
 | 6 | Expanded Group and leader profile | [`version-6/`](version-6/) |
 
-Version 2 was removed during design review. Version 6 combines the original company profile and leader biography with the additional 2026 briefs. It presents the ten core verticals, further business concepts, a transport safety blueprint, and community initiatives. The newer concepts are described as directions from the supplied materials rather than confirmed operating services.
+Version 2 was removed during design review. Every available version combines the original company profile and leader biography with the additional 2026 briefs. Visitors can open 29 project briefs covering the ten core verticals, newer business concepts, community initiatives, and a seven-step transport safety storyboard. Version 1 uses a project mosaic, Version 3 an editorial index, Version 4 a horizontal reel, Version 5 a dossier index, and Version 6 project links within its existing editorial sections. Each project opens a detailed popup. Newer concepts are described as directions from the supplied materials rather than confirmed operating services.
 
 The leader portraits in these concepts are illustrative placeholders. Replace them with an official photograph before treating a version as a final corporate site.
 

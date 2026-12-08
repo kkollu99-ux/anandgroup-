@@ -29,7 +29,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html gallery.css _site/
-          cp -R version-1 version-3 version-4 version-5 version-6 _site/
+          cp -R shared version-1 version-3 version-4 version-5 version-6 _site/
       - name: Upload all portfolio versions
         uses: actions/upload-pages-artifact@v4
         with:
