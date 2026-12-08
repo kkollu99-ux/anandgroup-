@@ -27,38 +27,38 @@
     {
       name: 'Anand Pharmax',
       quote: '“The Backbone of Global Healthcare”',
-      description: 'The corporate profile presents Anand Pharmax around generic medicines, bulk drugs, API quality, and scalable pharmaceutical supply chains.',
-      specialties: ['Chemical synthesis and production', 'Global pharma supply chains', 'API purity and yield quality', 'Laboratories and factories']
+      description: 'The original profile outlines medicines, APIs, and pharmaceutical supply chains. A later Anand Pharma brief adds a vision for faster, more transparent access to medicines.',
+      specialties: ['Generic medicines and APIs', 'Quality-focused supply chains', 'Transparent medicine choices (concept)', 'Timely doorstep access (vision)']
     },
     {
       name: 'Anand Food',
       quote: '“The Taste of Tradition”',
-      description: 'Anand Food brings together regional delicacies and heritage-rich Indian flavors for the modern dining table.',
-      specialties: ['Traditional food consolidation', 'Regional delicacy sourcing', 'Heritage culinary curation', 'Authentic flavor preservation']
+      description: 'Anand Food explores Indian culinary heritage. The newer food brief introduces AmruthDhan for sourced buffalo milk and FamAdda for regional specialties from their places of origin.',
+      specialties: ['AmruthDhan: buffalo milk', 'FamAdda: regional food curation', 'Source-led authenticity', 'Freshness and quality']
     },
     {
       name: 'Anand Elitiest Services',
       quote: '“Exclusive Service for the Elite”',
-      description: 'Bespoke hospitality and security services for influencers, celebrities, and political figures travelling away from home.',
-      specialties: ['VIP security and protocol', 'Luxury concierge services', 'Event management', 'Privacy and confidentiality operations']
+      description: 'The core profile describes bespoke hospitality and security. Additional service briefs explore Anand Yatra, Anand Celebrity Service, and Anand Lockers as adjacent ideas.',
+      specialties: ['Travel planning and itineraries', 'Discreet celebrity travel support', 'Private storage concept', 'Concierge coordination']
     },
     {
       name: 'Anand Tech',
       quote: '“Innovating the Future”',
-      description: 'The Group\'s technology vertical focuses on products and solutions that improve efficiency for businesses and consumers.',
-      specialties: ['AI and automation solutions', 'Software engineering', 'Product development', 'Technology consultancy']
+      description: 'Software and automation interests now sit alongside an Anand Technology & Safety concept for safer travel through sensing, readiness checks, alerts, and coordinated response.',
+      specialties: ['AI and automation', 'Vehicle safety monitoring concept', 'Driver readiness and alerts', 'Emergency response coordination']
     },
     {
       name: "Anand Impex's",
       quote: '“Connecting Global Markets”',
-      description: 'Anand Impex\'s handles international trade interests, connecting products and innovation across borders.',
-      specialties: ['Import and export management', 'Customs and compliance', 'Global supply chains', 'International trade logistics']
+      description: 'The newer imports and exports brief expands the original trade interest with global sourcing, cross-border movement, and national distribution.',
+      specialties: ['International exports', 'Global imports and sourcing', 'National distribution', 'Trade documentation and logistics']
     },
     {
       name: 'Anand Capital.',
       quote: '“Fueling Growth & Prosperity Globally”',
-      description: 'Anand Capital focuses on portfolios, strategic investment, and capital allocation for sustainable long-term growth.',
-      specialties: ['Investment management', 'Corporate finance', 'Asset allocation', 'Strategic funding']
+      description: 'The original Capital vertical centers on long-term investment. Later notes outline possible wealth consultancy, lending, and share broking services.',
+      specialties: ['Strategic capital allocation', 'Wealth consultancy concept', 'NBFC lending concept', 'Share broking concept']
     }
   ];
 
