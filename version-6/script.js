@@ -119,11 +119,11 @@
     window.particlesJS('particles-field', {
       particles: {
         number: { value: mobile ? 25 : 55, density: { enable: true, value_area: 680 } },
-        color: { value: ['#f9a33b', '#f8ead4', '#99b9c4'] },
+        color: { value: ['#deb356', '#f3ebd9', '#9cacc1'] },
         shape: { type: 'circle' },
         opacity: { value: .48, random: true },
         size: { value: 2.4, random: true },
-        line_linked: { enable: true, distance: 115, color: '#f9ba6b', opacity: .19, width: 1 },
+        line_linked: { enable: true, distance: 115, color: '#e5c57f', opacity: .19, width: 1 },
         move: { enable: true, speed: .8, direction: 'none', random: true, straight: false, out_mode: 'out', bounce: false }
       },
       interactivity: {

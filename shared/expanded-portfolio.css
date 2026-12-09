@@ -1,11 +1,11 @@
 .agx {
-  --agx-bg: #f4efe5;
-  --agx-ink: #14223a;
-  --agx-muted: #5c6878;
-  --agx-accent: #d97316;
-  --agx-panel: #fffdf8;
-  --agx-panel-alt: #e8e8e3;
-  --agx-line: rgba(20, 34, 58, .19);
+  --agx-bg: #f2efe7;
+  --agx-ink: #0d2340;
+  --agx-muted: #5a677a;
+  --agx-accent: #906720;
+  --agx-panel: #fefcf9;
+  --agx-panel-alt: #eee8dd;
+  --agx-line: rgba(20, 36, 58, .19);
   --agx-heading: var(--display, Georgia, serif);
   --agx-em: var(--serif, Georgia, serif);
   --agx-weight: 700;
@@ -15,13 +15,13 @@
   font-family: var(--body, Manrope, sans-serif);
 }
 .agx-v3 {
-  --agx-bg: #e5eee9;
-  --agx-ink: #15313a;
-  --agx-muted: #53666a;
-  --agx-accent: #bc5731;
-  --agx-panel: #fbfaf6;
+  --agx-bg: #e5e9ee;
+  --agx-ink: #0d2340;
+  --agx-muted: #4c5c71;
+  --agx-accent: #906720;
+  --agx-panel: #fbf9f6;
   --agx-panel-alt: #f2efe7;
-  --agx-line: rgba(21, 49, 58, .2);
+  --agx-line: rgba(23, 37, 56, .2);
   --agx-heading: var(--serif);
   --agx-em: var(--serif);
   --agx-weight: 400;
@@ -29,25 +29,25 @@
   --agx-body: var(--sans);
 }
 .agx-v4 {
-  --agx-bg: #0d2c2b;
-  --agx-ink: #f8f4e9;
-  --agx-muted: #b8ccc4;
-  --agx-accent: #ddb98a;
-  --agx-panel: #16413d;
-  --agx-panel-alt: #1b4943;
-  --agx-line: rgba(248, 244, 233, .25);
+  --agx-bg: #0d2340;
+  --agx-ink: #f6f2eb;
+  --agx-muted: #b6c0ce;
+  --agx-accent: #e1c27d;
+  --agx-panel: #19293e;
+  --agx-panel-alt: #1e2f46;
+  --agx-line: rgba(246, 242, 235, .25);
   --agx-heading: var(--display);
   --agx-em: var(--display);
   --agx-weight: 500;
 }
 .agx-v5 {
-  --agx-bg: #e7e8df;
-  --agx-ink: #15332f;
-  --agx-muted: #5c7067;
-  --agx-accent: #c75c43;
-  --agx-panel: #fcfbf6;
-  --agx-panel-alt: #d5e2d7;
-  --agx-line: rgba(21, 51, 47, .23);
+  --agx-bg: #ece7db;
+  --agx-ink: #0d2340;
+  --agx-muted: #52637a;
+  --agx-accent: #906720;
+  --agx-panel: #fbfaf7;
+  --agx-panel-alt: #d4dbe3;
+  --agx-line: rgba(23, 34, 49, .23);
   --agx-heading: var(--display);
   --agx-em: var(--display);
   --agx-weight: 700;
@@ -100,14 +100,14 @@
 .agx-community-card > span { color: var(--agx-accent); }
 .agx-community-card h4 { margin: 31px 0 12px; color: var(--agx-bg); font: var(--agx-weight) clamp(30px, 3vw, 45px)/1 var(--agx-heading); }
 .agx-community-card p { margin: 0; color: var(--agx-bg); opacity: .76; font: 400 12px/1.75 var(--agx-body, var(--body, sans-serif)); }
-.agx-v3 .agx-community .agx-kicker, .agx-v3 .agx-community-card > span { color: #f2aa83; }
-.agx-v5 .agx-community .agx-kicker, .agx-v5 .agx-community-card > span { color: #f2a58d; }
-.agx-v4 .agx-community { background: #f1e6d5; color: #173836; }
-.agx-v4 .agx-community .agx-kicker, .agx-v4 .agx-community-card > span { color: #925738; }
-.agx-v4 .agx-community h3, .agx-v4 .agx-community-card h4 { color: #173836; }
-.agx-v4 .agx-community > p, .agx-v4 .agx-community-card p { color: #335a54; opacity: 1; }
-.agx-v4 .agx-community-grid { border-color: rgba(23,56,54,.3); }
-.agx-v4 .agx-community-card { border-color: rgba(23,56,54,.24); }
+.agx-v3 .agx-community .agx-kicker, .agx-v3 .agx-community-card > span { color: #e2c993; }
+.agx-v5 .agx-community .agx-kicker, .agx-v5 .agx-community-card > span { color: #e4cd9b; }
+.agx-v4 .agx-community { background: #ede7d9; color: #192636; }
+.agx-v4 .agx-community .agx-kicker, .agx-v4 .agx-community-card > span { color: #857145; }
+.agx-v4 .agx-community h3, .agx-v4 .agx-community-card h4 { color: #192636; }
+.agx-v4 .agx-community > p, .agx-v4 .agx-community-card p { color: #364457; opacity: 1; }
+.agx-v4 .agx-community-grid { border-color: rgba(25, 38, 54, .3); }
+.agx-v4 .agx-community-card { border-color: rgba(25, 38, 54, .24); }
 .agx-end { display: flex; justify-content: space-between; gap: 30px; margin-top: 30px; color: var(--agx-muted); }
 .agx-end p { max-width: 650px; margin: 0; font: 400 11px/1.6 var(--agx-body, var(--body, sans-serif)); }
 .agx-end a { align-self: flex-start; white-space: nowrap; color: var(--agx-accent); }
@@ -132,7 +132,7 @@
   .agx-community { padding: 30px 25px; }
   .agx-community-grid { display: block; }
   .agx-community-card, .agx-community-card:first-child { min-height: 0; padding: 25px 0; border-right: 0; border-bottom: 1px solid rgba(255,255,255,.3); }
-  .agx-v4 .agx-community-card { border-color: rgba(23,56,54,.24); }
+  .agx-v4 .agx-community-card { border-color: rgba(25, 38, 54, .24); }
   .agx-community-card h4 { margin-top: 20px; font-size: 37px; }
   .agx-end { flex-direction: column; gap: 20px; }
 }

@@ -1,11 +1,11 @@
 :root {
-  --ink: #14223a;
-  --ink-soft: #5c6878;
-  --paper: #f7f6f2;
-  --paper-deep: #eeece5;
-  --orange: #d97316;
-  --gold: #f1a323;
-  --line: rgba(20, 34, 58, .18);
+  --ink: #0d2340;
+  --ink-soft: #5a677a;
+  --paper: #f8f6f1;
+  --paper-deep: #f0ece3;
+  --orange: #906720;
+  --gold: #e1c27d;
+  --line: rgba(20, 36, 58, .18);
   --mono: "DM Mono", monospace;
   --display: "DM Sans", sans-serif;
   --serif: "Playfair Display", Georgia, serif;
@@ -38,11 +38,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .eyebrow, .section-label, .leader-name, .venture-index, .column-label, .globe-caption { font: 500 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; }
 .eyebrow { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin: 0 0 35px; color: var(--ink-soft); }
 .eyebrow-divider { color: var(--orange); }
-.status-dot { flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 4px rgba(217, 115, 22, .14); }
+.status-dot { flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 4px rgba(190, 145, 49, .14); }
 .hero-lead-grid { display: grid; grid-template-columns: clamp(116px, 12vw, 152px) minmax(0, 1fr); gap: clamp(14px, 2vw, 25px); align-items: start; }
-.leader-portrait { position: relative; grid-column: 1; grid-row: 1; width: 100%; height: clamp(220px, 22vw, 282px); margin: 5px 0 0; overflow: hidden; background: #e4dbcd; }
+.leader-portrait { position: relative; grid-column: 1; grid-row: 1; width: 100%; height: clamp(220px, 22vw, 282px); margin: 5px 0 0; overflow: hidden; background: #e5ddcc; }
 .leader-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 66% center; }
-.leader-portrait figcaption { position: absolute; inset: auto 0 0; padding: 12px 8px 8px; color: #fff; background: linear-gradient(transparent, rgba(20, 34, 58, .8)); font: 500 8px var(--mono); letter-spacing: .06em; text-align: center; text-transform: uppercase; }
+.leader-portrait figcaption { position: absolute; inset: auto 0 0; padding: 12px 8px 8px; color: #fff; background: linear-gradient(transparent, rgba(20, 36, 58, .8)); font: 500 8px var(--mono); letter-spacing: .06em; text-align: center; text-transform: uppercase; }
 .hero-lead-copy { grid-column: 2; min-width: 0; }
 .leader-name { margin: 1px 0 26px; color: var(--orange); line-height: 1.5; }
 h1, h2, h3, p { margin-top: 0; }
@@ -58,13 +58,13 @@ h1 em, h2 em { color: var(--orange); font: italic 500 .98em/1.02 var(--serif); l
 
 .globe-stage { position: relative; display: grid; place-items: center; height: 680px; min-width: 0; cursor: grab; touch-action: pan-y; user-select: none; }
 .globe-stage:active { cursor: grabbing; }
-#globe { position: relative; z-index: 2; justify-self: end; width: min(100%, 660px); height: auto; transform: scale(.95); filter: drop-shadow(0 24px 32px rgba(20, 34, 58, .12)); }
-.orbit { position: absolute; width: 80%; height: 29%; border: 1px solid rgba(20, 34, 58, .13); border-radius: 50%; pointer-events: none; }
+#globe { position: relative; z-index: 2; justify-self: end; width: min(100%, 660px); height: auto; transform: scale(.95); filter: drop-shadow(0 24px 32px rgba(20, 36, 58, .12)); }
+.orbit { position: absolute; width: 80%; height: 29%; border: 1px solid rgba(20, 36, 58, .13); border-radius: 50%; pointer-events: none; }
 .orbit-one { transform: rotate(-29deg); }
-.orbit-two { width: 72%; height: 43%; transform: rotate(38deg); border-color: rgba(20, 34, 58, .08); }
+.orbit-two { width: 72%; height: 43%; transform: rotate(38deg); border-color: rgba(20, 36, 58, .08); }
 .glow { position: absolute; border-radius: 50%; filter: blur(40px); pointer-events: none; }
-.glow-a { width: 30%; height: 30%; top: 24%; left: 24%; background: rgba(241, 163, 35, .16); }
-.glow-b { width: 24%; height: 24%; right: 18%; bottom: 21%; background: rgba(20, 34, 58, .1); }
+.glow-a { width: 30%; height: 30%; top: 24%; left: 24%; background: rgba(212, 165, 64, .16); }
+.glow-b { width: 24%; height: 24%; right: 18%; bottom: 21%; background: rgba(20, 36, 58, .1); }
 .globe-caption { position: absolute; z-index: 3; bottom: 90px; left: 5%; display: flex; align-items: center; gap: 12px; color: var(--ink-soft); font-size: 9px; white-space: nowrap; pointer-events: none; }
 .globe-caption > span:first-child { color: var(--orange); }
 .caption-rule { width: 40px; height: 1px; background: var(--ink-soft); opacity: .6; }

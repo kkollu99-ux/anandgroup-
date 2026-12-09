@@ -55,23 +55,23 @@
     ctx.translate(cx, cy);
     const globeGradient = ctx.createRadialGradient(-radius * .45, -radius * .55, radius * .05, 0, 0, radius * 1.2);
     globeGradient.addColorStop(0, '#f2efe7');
-    globeGradient.addColorStop(.6, '#c9d2d9');
-    globeGradient.addColorStop(1, '#8497aa');
+    globeGradient.addColorStop(.6, '#c9d0d9');
+    globeGradient.addColorStop(1, '#8494aa');
     ctx.beginPath(); ctx.arc(0, 0, radius, 0, TAU); ctx.fillStyle = globeGradient; ctx.fill();
     ctx.save(); ctx.clip();
     (worldRings.length ? worldRings : landmasses).forEach((landmass) => drawLandmass(landmass, radius));
     ctx.globalAlpha = 1;
-    ctx.strokeStyle = 'rgba(20, 34, 58, .15)'; ctx.lineWidth = Math.max(1, dpr * .7);
+    ctx.strokeStyle = 'rgba(20, 36, 58, .15)'; ctx.lineWidth = Math.max(1, dpr * .7);
     for (let lat = -60; lat <= 60; lat += 20) drawLine(Array.from({ length: 61 }, (_, i) => project(lat, -180 + i * 6, radius, state.rotY, state.rotX)));
     for (let lon = -160; lon <= 180; lon += 20) drawLine(Array.from({ length: 61 }, (_, i) => project(-90 + i * 3, lon, radius, state.rotY, state.rotX)));
     const hyderabad = project(17.385, 78.4867, radius, state.rotY, state.rotX);
     if (hyderabad.z > 0) {
       ctx.globalAlpha = 1;
-      ctx.beginPath(); ctx.arc(hyderabad.x, hyderabad.y, 8 * dpr, 0, TAU); ctx.fillStyle = 'rgba(217, 115, 22, .28)'; ctx.fill();
-      ctx.beginPath(); ctx.arc(hyderabad.x, hyderabad.y, 3.2 * dpr, 0, TAU); ctx.fillStyle = '#d97316'; ctx.fill();
+      ctx.beginPath(); ctx.arc(hyderabad.x, hyderabad.y, 8 * dpr, 0, TAU); ctx.fillStyle = 'rgba(190, 145, 49, .28)'; ctx.fill();
+      ctx.beginPath(); ctx.arc(hyderabad.x, hyderabad.y, 3.2 * dpr, 0, TAU); ctx.fillStyle = '#be9131'; ctx.fill();
     }
     ctx.restore();
-    ctx.beginPath(); ctx.arc(0, 0, radius, 0, TAU); ctx.strokeStyle = 'rgba(20, 34, 58, .3)'; ctx.lineWidth = 1.5 * dpr; ctx.stroke();
+    ctx.beginPath(); ctx.arc(0, 0, radius, 0, TAU); ctx.strokeStyle = 'rgba(20, 36, 58, .3)'; ctx.lineWidth = 1.5 * dpr; ctx.stroke();
     ctx.restore();
 
     if (!state.drag && !reducedMotion.matches) state.rotY += state.velocity;
@@ -86,10 +86,10 @@
     ctx.beginPath();
     points.forEach((point, index) => index ? ctx.lineTo(point.x, point.y) : ctx.moveTo(point.x, point.y));
     ctx.closePath();
-    ctx.fillStyle = '#344860';
+    ctx.fillStyle = '#344660';
     ctx.globalAlpha = visibility > 0 ? .78 : .22;
     ctx.fill();
-    ctx.strokeStyle = 'rgba(20, 34, 58, .28)';
+    ctx.strokeStyle = 'rgba(20, 36, 58, .28)';
     ctx.lineWidth = Math.max(1, dpr * .75);
     ctx.globalAlpha = visibility > 0 ? .48 : .12;
     ctx.stroke();

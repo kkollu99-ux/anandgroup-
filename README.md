@@ -2,6 +2,8 @@
 
 Open [`index.html`](index.html) to browse the five available website versions for Lankalapalli Anand Kumar and Anand Group INTL PVT. LTD.
 
+All five versions and the gallery use the same navy blue and gold palette while retaining their individual layouts and project exploration styles.
+
 | Version | Direction | Folder |
 | --- | --- | --- |
 | 1 | Original globe landing page | [`version-1/`](version-1/) |

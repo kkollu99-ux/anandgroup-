@@ -6,11 +6,11 @@
     window.particlesJS('particles-field', {
       particles: {
         number: { value: mobile ? 26 : 68, density: { enable: true, value_area: 900 } },
-        color: { value: ['#d7bd8e', '#e8e4d7', '#9abdb5'] },
+        color: { value: ['#cdbc98', '#eae3d5', '#9ba9bc'] },
         shape: { type: 'circle' },
         opacity: { value: .42, random: true, anim: { enable: true, speed: .3, opacity_min: .12, sync: false } },
         size: { value: 2.4, random: true },
-        line_linked: { enable: true, distance: 145, color: '#a3c0b6', opacity: .17, width: 1 },
+        line_linked: { enable: true, distance: 145, color: '#a2afc1', opacity: .17, width: 1 },
         move: { enable: true, speed: .85, direction: 'none', random: true, straight: false, out_mode: 'out', bounce: false }
       },
       interactivity: {
