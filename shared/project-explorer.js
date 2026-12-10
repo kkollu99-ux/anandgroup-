@@ -1,22 +1,15 @@
 (() => {
   const projects = [
-    { id: 'infra', name: 'Anand Infra.', lane: 'core', field: 'Built environment', stage: 'Corporate profile', summary: 'Infrastructure planned with lasting quality in mind.', brief: 'Anand Infra plans commercial complexes, townships, industrial structures, warehouses and public utilities through scientific planning and strict quality control.', details: ['Commercial complexes and residential townships', 'Industrial structures and warehouses', 'Public utilities and community infrastructure', 'Scientific planning and quality control'] },
-    { id: 'realty', name: 'Anand Realtyy', lane: 'core', field: 'Built environment', stage: 'Corporate profile', summary: 'Property development rooted in trust and transparency.', brief: 'Anand Realtyy combines meticulous property-document scrutiny, ethical practice, modern design and Vastu-informed planning to create balanced spaces with lasting value.', details: ['Meticulous document scrutiny', 'Modern and Vastu-informed design', 'Balanced, future-ready spaces', 'Accessible quality and long-term value'] },
-    { id: 'cinemaz', name: 'Anand Cinemaz', lane: 'core', field: 'Culture', stage: 'Corporate profile', summary: 'Films with creativity and social purpose.', brief: 'Anand Cinemaz develops meaningful films that aim to entertain and inspire, pairing artistic integrity and modern storytelling with social messages.', details: ['Meaningful film production', 'Modern storytelling', 'Artistic integrity', 'Stories with social purpose'] },
-    { id: 'daiiryz', name: 'Anand Daiiryz', lane: 'core', field: 'Food & care', stage: 'Corporate profile', summary: 'A farm-to-home dairy model centered on freshness.', brief: 'Anand Daiiryz connects rural dairy farms with urban households through a daily home-delivery model built around freshness, hygiene and cold-chain care.', details: ['Farm-to-home delivery', 'Cold-chain logistics', 'Milk and dairy products', 'Daily subscription model'] },
-    { id: 'pharmax', name: 'Anand Pharmax', lane: 'core', field: 'Food & care', stage: 'Corporate profile', summary: 'Precision in medicines and pharmaceutical ingredients.', brief: 'Anand Pharmax focuses on generic medicines, bulk drugs and active pharmaceutical ingredients, with precision, purity and scalable production at the centre of its manufacturing vision.', details: ['Generic medicine and bulk-drug production', 'Chemical synthesis and APIs', 'Purity and yield quality', 'Global pharmaceutical supply-chain ambitions'] },
-    { id: 'food', name: 'Anand Food', lane: 'core', field: 'Food & care', stage: 'Corporate profile', summary: 'Bringing heritage flavors to the modern table.', brief: 'Anand Food brings regional delicacies and traditional Indian flavours together, protecting their origin and authenticity for the modern table.', details: ['Regional delicacy sourcing', 'Traditional food consolidation', 'Heritage culinary curation', 'Flavor preservation'] },
-    { id: 'elitiest', name: 'Anand Elitiest Services', lane: 'core', field: 'Movement & service', stage: 'Corporate profile', summary: 'Coordinated travel, hospitality, and security.', brief: 'Anand Elitiest Services brings itinerary planning, hospitality, security and privacy into one experience for public figures travelling away from home.', details: ['VIP protocol and security coordination', 'Luxury concierge services', 'Travel itinerary management', 'Privacy and confidentiality'] },
-    { id: 'tech', name: 'Anand Tech', lane: 'core', field: 'Technology', stage: 'Corporate profile', summary: 'Tools designed to solve practical problems.', brief: 'Anand Tech develops software, automation and integrated technology products designed to solve practical problems for businesses and consumers.', details: ['AI and automation ideas', 'Software engineering', 'Product development', 'Technology consultancy'] },
-    { id: 'impex', name: "Anand Impex's", lane: 'core', field: 'Trade', stage: 'Corporate profile', summary: 'Connecting Indian products and global markets.', brief: 'Anand Impex’s connects Indian and international markets through import and export management, sourcing, customs and cross-border logistics.', details: ['Imports and exports', 'Customs and compliance', 'Global sourcing and supply chains', 'Domestic distribution across India'] },
-    { id: 'capital', name: 'Anand Capital.', lane: 'core', field: 'Finance', stage: 'Corporate profile', summary: 'Long-term allocation and venture funding.', brief: 'Anand Capital focuses on investment management, corporate finance, asset allocation and strategic funding for sustainable long-term growth.', details: ['Investment management', 'Corporate finance', 'Asset allocation', 'Strategic funding'] },
+    { id: 'infra', name: 'Anand Infra', lane: 'foundation', field: 'Built environment', stage: 'Company story', summary: 'Infrastructure planned with lasting quality in mind.', brief: 'Anand Infra plans commercial complexes, townships, industrial structures, warehouses and public utilities through scientific planning and strict quality control.', details: ['Commercial complexes and residential townships', 'Industrial structures and warehouses', 'Public utilities and community infrastructure', 'Scientific planning and quality control'] },
+    { id: 'realty', name: 'Anand Realtyy', lane: 'foundation', field: 'Built environment', stage: 'Company story', summary: 'Property development rooted in trust and transparency.', brief: 'Anand Realtyy combines meticulous property-document scrutiny, ethical practice, modern design and Vastu-informed planning to create balanced spaces with lasting value.', details: ['Meticulous document scrutiny', 'Modern and Vastu-informed design', 'Balanced, future-ready spaces', 'Accessible quality and long-term value'] },
+    { id: 'cinemaz', name: 'Anand Cinemaz', lane: 'foundation', field: 'Culture', stage: 'Company story', summary: 'Films with creativity and social purpose.', brief: 'Anand Cinemaz develops meaningful films that aim to entertain and inspire, pairing artistic integrity and modern storytelling with social messages.', details: ['Meaningful film production', 'Modern storytelling', 'Artistic integrity', 'Stories with social purpose'] },
 
     { id: 'events', name: 'Anand Events', lane: 'culture', field: 'Culture & experience', stage: 'Project brief', summary: 'Film launches and public experiences with production detail.', brief: 'Anand Events brings films, artists, brands and audiences together through launches, release celebrations, cultural festivals and live corporate experiences.', details: ['Audio, trailer, pre-release, and post-release film launches', 'Film release shows and fan-engaging promotions', 'Corporate shows, product launches, and cultural festivals', 'New Year celebrations and celebrity nights'] },
     { id: 'media', name: 'Anand Media', lane: 'culture', field: 'Culture & experience', stage: 'Project brief', summary: 'Stories and conversations intended to inspire.', brief: 'Anand Media develops informative and inspirational content through podcasts, cultural programming, talk shows and a satellite-channel vision.', details: ['Satellite-channel concept for infotainment and culture', 'Podcasts with renowned people and unsung heroes', 'Talk shows and real-life stories', 'Motivational and social-impact content'] },
     { id: 'awards', name: 'Anand Awards', lane: 'culture', field: 'Culture & experience', stage: 'Project brief', summary: 'A platform for recognizing work that makes an impact.', brief: 'Anand Awards celebrates achievement in business, healthcare, entertainment and other fields, giving people who create impact a platform for recognition.', details: ['Business and entrepreneurship', 'Pharma and healthcare', 'Film and entertainment', 'Other change-makers and organizations'] },
     { id: 'devocation', name: 'Anand Devocation', lane: 'culture', field: 'Culture & experience', stage: 'Project brief', summary: 'Pilgrimages informed by place, history, and ritual.', brief: 'Anand Devocation designs pilgrimages around sacred destinations, temple history, rituals and local culture to make each journey more meaningful.', details: ['Curated journeys to sacred destinations', 'Temple history, rituals, and traditions', 'Themed experiences reflecting each site', 'Stay information and culturally inspired amenities'] },
 
-    { id: 'amruthdhan', name: 'AmruthDhan', lane: 'food', field: 'Food & care', stage: 'Food brief', summary: 'Pure buffalo milk, cared for from farm to home.', brief: 'AmruthDhan is the buffalo-milk division of Anand Foods, centred on trusted farms, quality checks and a fresh farm-to-home supply chain.', details: ['Buffalo milk sourced from trusted dairy farms', 'Quality checks at each stage', 'A no-additives product vision', 'Freshness from farm to household'] },
+    { id: 'amruthdhan', name: 'AmruthDhan', lane: 'food', field: 'Food & care', stage: 'Food brief', summary: 'Pure buffalo milk, cared for from farm to home.', brief: 'AmruthDhan focuses on buffalo milk from trusted farms, quality checks and a fresh farm-to-home supply chain.', details: ['Buffalo milk sourced from trusted dairy farms', 'Quality checks at each stage', 'A no-additives product vision', 'Freshness from farm to household'] },
     { id: 'famadda', name: 'FamAdda', lane: 'food', field: 'Food & care', stage: 'Project brief', summary: 'Regional foods brought together through their makers.', brief: 'FamAdda brings sweets, snacks and regional specialities from their places of origin together in a pan-India food experience.', details: ['Direct sourcing from original shops and cities', 'Packaging designed to preserve taste and aroma', 'Sweets from Bengal and namkeens from Rajasthan', 'Snacks and specialties from Andhra, Telangana, Maharashtra, Tamil Nadu, Kerala, and beyond'] },
     { id: 'pharma', name: 'Anand Pharma', lane: 'food', field: 'Food & care', stage: 'Vision concept', summary: 'A vision for faster, clearer medicine access.', brief: 'Anand Pharma envisions faster access to genuine medicines, with a 15-minute doorstep goal, equivalent options across trusted brands and transparent pricing.', details: ['Vision for timely doorstep access to genuine medicines', 'Equivalent medicines across trusted brands', 'Transparent pricing and informed choice', 'Planned coordination between licensed pharmacies and delivery logistics'] },
 
@@ -38,24 +31,23 @@
   ];
 
   // Navigation groups describe subject matter, not legal ownership or operating status.
-  // Anand Imports & Exports is folded into the Impex brief; repeated draft names appear once.
   const contentGroups = [
-    { title: 'Built environment', description: 'Places shaped by careful planning, trusted documentation and lasting construction.', core: ['infra', 'realty'], related: [] },
-    { title: 'Film & media', description: 'Stories, live experiences and recognition that bring people together.', core: ['cinemaz'], related: ['events', 'media', 'awards'] },
-    { title: 'Food & dairy', description: 'Fresh daily essentials and the authentic flavours of India.', core: ['daiiryz', 'food'], related: ['amruthdhan', 'famadda'] },
-    { title: 'Healthcare', description: 'Precision in medicines and a vision for faster access to care.', core: ['pharmax'], related: ['pharma'] },
-    { title: 'Technology & safety', description: 'Practical innovation and connected thinking for safer journeys.', core: ['tech'], related: ['technology-safety', 'safety-system'] },
-    { title: 'Trade & logistics', description: 'International commerce and careful parcel movement.', core: ['impex'], related: ['shipping'] },
-    { title: 'Finance', description: 'Capital, planning, lending and market access.', core: ['capital'], related: ['wealth', 'nbfc', 'broking'] },
-    { title: 'Travel & services', description: 'Journeys, private support and secure storage.', core: ['elitiest'], related: ['celebrity', 'yatra', 'devocation', 'lockers'] },
-    { title: 'Community', description: 'Youth service, family support and spiritual tradition.', core: [], related: ['youth', 'seva', 'maa-sena'] }
+    { title: 'Built environment', description: 'Places shaped by careful planning, trusted documentation and lasting construction.', foundations: ['infra', 'realty'], related: [] },
+    { title: 'Film & media', description: 'Stories, live experiences and recognition that bring people together.', foundations: ['cinemaz'], related: ['events', 'media', 'awards'] },
+    { title: 'Food & dairy', description: 'Fresh daily essentials and the authentic flavours of India.', foundations: [], related: ['amruthdhan', 'famadda'] },
+    { title: 'Healthcare', description: 'A vision for faster access to genuine medicines.', foundations: [], related: ['pharma'] },
+    { title: 'Technology & safety', description: 'Connected thinking for safer journeys.', foundations: [], related: ['technology-safety', 'safety-system'] },
+    { title: 'Trade & logistics', description: 'Careful parcel movement across domestic and international routes.', foundations: [], related: ['shipping'] },
+    { title: 'Finance', description: 'Planning, lending concepts and market access.', foundations: [], related: ['wealth', 'nbfc', 'broking'] },
+    { title: 'Travel & services', description: 'Journeys, private support and secure storage.', foundations: [], related: ['celebrity', 'yatra', 'devocation', 'lockers'] },
+    { title: 'Community', description: 'Youth service, family support and spiritual tradition.', foundations: [], related: ['youth', 'seva', 'maa-sena'] }
   ];
 
   const brandIds = new Set(['amruthdhan', 'famadda']);
   const initiativeIds = new Set(['awards', 'youth', 'seva', 'maa-sena']);
-  const kindOf = project => project.lane === 'core' ? 'vertical' : brandIds.has(project.id) ? 'brand'
+  const kindOf = project => project.lane === 'foundation' ? 'foundation' : brandIds.has(project.id) ? 'brand'
     : initiativeIds.has(project.id) ? 'initiative' : project.id === 'safety-system' ? 'blueprint' : 'service';
-  const kindLabels = { vertical: 'Business vertical', service: 'Emerging service', brand: 'Food venture', initiative: 'Initiative', blueprint: 'Safety vision' };
+  const kindLabels = { foundation: 'Founding field', service: 'Emerging service', brand: 'Food venture', initiative: 'Initiative', blueprint: 'Safety vision' };
   const typeLabelOf = project => project.id === 'amruthdhan' ? 'Milk division' : project.id === 'famadda' ? 'Food concept' : kindLabels[kindOf(project)];
   const safetySteps = [
     { name: 'Bus fitness', problem: 'Mechanical or electrical faults can go unnoticed.', response: 'A pre-trip check of brakes, tyres, wiring, engine, and structural condition.' },
@@ -68,17 +60,15 @@
   ];
 
   const filters = [
-    ['featured', 'Featured'], ['all', 'All directions'], ['vertical', 'Businesses'], ['service', 'Services'],
+    ['featured', 'Featured'], ['all', 'All directions'], ['foundation', 'Foundations'], ['service', 'Services'],
     ['brand', 'Food ventures'], ['initiative', 'Initiatives'], ['blueprint', 'Safety vision']
   ];
-  const featured = new Set(['realty', 'cinemaz', 'events', 'amruthdhan', 'shipping', 'technology-safety', 'youth', 'safety-system']);
+  const featured = new Set(['infra', 'realty', 'cinemaz', 'events', 'amruthdhan', 'shipping', 'technology-safety', 'youth', 'safety-system']);
   const byId = new Map(projects.map(project => [project.id, project]));
   const byName = new Map(projects.map(project => [project.name.toLowerCase(), project.id]));
-  const areaOf = id => contentGroups.find(group => [...group.core, ...group.related].includes(id))?.title || 'Group brief';
+  const areaOf = id => contentGroups.find(group => [...group.foundations, ...group.related].includes(id))?.title || 'Group brief';
   byName.set('maa sena', 'maa-sena');
   byName.set('anand religious trust', 'maa-sena');
-  byName.set('anand imports & exports', 'impex');
-  byName.set('anand foods', 'food');
   const make = (tag, className, text) => {
     const node = document.createElement(tag);
     if (className) node.className = className;
@@ -151,9 +141,9 @@
     dialog.querySelector('.pd-summary').textContent = project.summary;
     dialog.querySelector('.pd-brief').textContent = project.brief;
     dialog.querySelector('.pd-details ul').replaceChildren(...project.details.map(item => make('li', '', item)));
-    const group = contentGroups.find(item => [...item.core, ...item.related].includes(id));
+    const group = contentGroups.find(item => [...item.foundations, ...item.related].includes(id));
     const related = dialog.querySelector('.pd-related');
-    const siblings = group ? [...group.core, ...group.related].filter(otherId => otherId !== id) : [];
+    const siblings = group ? [...group.foundations, ...group.related].filter(otherId => otherId !== id) : [];
     related.hidden = siblings.length === 0;
     related.querySelector('.pd-related-links').replaceChildren(...siblings.map(otherId => {
       const other = byId.get(otherId);
@@ -203,7 +193,7 @@
 
     const counts = make('div', 'pm-counts');
     [
-      ['10', 'Business verticals'], ['12', 'Service directions'], ['02', 'Food ventures'],
+      ['03', 'Founding fields'], ['12', 'Service directions'], ['02', 'Food ventures'],
       ['04', 'Initiatives'], ['01', 'Safety vision']
     ].forEach(([value, label]) => {
       const item = make('div', 'pm-count');
@@ -216,10 +206,10 @@
       const card = make('article', 'pm-group');
       const top = make('div', 'pm-group-top');
       top.append(make('span', '', String(index + 1).padStart(2, '0') + ' / 09'),
-        make('span', '', group.core.length ? `${group.core.length} CORE · ${group.related.length} MORE` : `${group.related.length} INITIATIVES`));
+        make('span', '', group.foundations.length ? `${group.foundations.length} FOUNDATIONS · ${group.related.length} MORE` : `${group.related.length} DIRECTIONS`));
       card.append(top, make('h4', '', group.title), make('p', 'pm-group-description', group.description));
       [
-        ['GROUP VERTICALS', group.core],
+        ['FOUNDING FIELDS', group.foundations],
         [group.title === 'Community' ? 'COMMUNITY INITIATIVES' : 'MORE TO EXPLORE', group.related]
       ].forEach(([label, ids]) => {
         if (!ids.length) return;
@@ -311,28 +301,6 @@
   if (horizonHeading) {
     horizonHeading.after(buildContentMap('v6'));
     horizonHeading.closest('#horizons').classList.add('is-mapped');
-  }
-
-  document.querySelectorAll('.venture').forEach(article => {
-    const title = article.querySelector('h3, strong');
-    const id = byName.get(title?.textContent.trim().toLowerCase());
-    if (!id) return;
-    const button = make('button', 'core-project-open', 'EXPLORE VERTICAL ↗');
-    button.type = 'button';
-    button.setAttribute('aria-label', `Explore ${title.textContent.trim()}`);
-    button.addEventListener('click', () => openProject(id, 'v' + (document.querySelector('.agx')?.className.match(/agx-v(\d)/)?.[1] || '1')));
-    article.append(button);
-  });
-
-  const panel = document.querySelector('.venture-panel .panel-body');
-  if (panel) {
-    const button = make('button', 'core-project-open', 'EXPLORE VERTICAL ↗');
-    button.type = 'button';
-    button.addEventListener('click', () => {
-      const title = document.querySelector('.venture-tab[aria-selected="true"] strong')?.textContent.trim().toLowerCase();
-      openProject(byName.get(title), 'v6');
-    });
-    panel.append(button);
   }
 
   document.querySelectorAll('.horizon-list li').forEach(item => {
