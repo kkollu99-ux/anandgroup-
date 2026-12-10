@@ -2,7 +2,7 @@
 
 Open [`index.html`](index.html) for the main company story: Anand Group's belief, its realty, infrastructure and cinema foundations, vision, mission, founder, and contact details. The five available design versions remain linked below that story.
 
-The main page and all five versions use the same navy blue and gold palette while retaining their individual layouts. The shared [content map](CONTENT-MAP.md) gives every version the same document-based hierarchy and clear labels for profile verticals, service briefs, brands, initiatives, and the bus-safety storyboard.
+The main page and all five versions use the same navy blue and gold palette while retaining their individual layouts. Each version now presents the company belief, Realtyy/Infra/Cinemaz foundations, motto and milestone from the company-story PDF. Vision and mission copy also follows that source. The shared [content map](CONTENT-MAP.md) gives every version the same document-based hierarchy and clear labels for profile verticals, service briefs, brands, initiatives, and the bus-safety storyboard.
 
 | Version | Direction | Folder |
 | --- | --- | --- |

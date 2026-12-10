@@ -3,20 +3,20 @@
     {
       name: 'Anand Infra.',
       quote: '“Building The Nation\'s Backbone”',
-      description: 'Anand Infra brings disciplined planning and durable engineering to townships, utilities and large public and private works.',
-      specialties: ['Large-scale township planning', 'Public and private sector utilities', 'Heavy civil engineering', 'Sustainable urban development']
+      description: 'Anand Infra plans commercial complexes, townships, industrial structures, warehouses and public utilities with quality control and long-term durability in mind.',
+      specialties: ['Commercial complexes and townships', 'Industrial structures and warehouses', 'Public utilities and community infrastructure', 'Scientific planning and quality control']
     },
     {
       name: 'Anand Realtyy',
       quote: '“The Steel and Soul of Building”',
-      description: 'Anand Realtyy brings careful legal scrutiny, strong construction standards and Vastu-informed design to residential, commercial and industrial spaces.',
-      specialties: ['Residential and commercial projects', 'Industrial structures and warehousing', 'Seven-stage legal scrutiny', 'Vastu-compliant architecture']
+      description: 'Anand Realtyy pairs careful property-document scrutiny with ethical practice, modern design and Vastu-informed planning to create lasting quality within reach.',
+      specialties: ['Meticulous document scrutiny', 'Modern and Vastu-informed design', 'Residential and commercial spaces', 'Accessible quality and long-term value']
     },
     {
       name: 'Anand Cinemaz',
       quote: '“Stories That Shape Society”',
-      description: 'Anand Cinemaz develops films and OTT stories that pair entertainment with social meaning, backed by ambitious production and talent development.',
-      specialties: ['Feature film production', 'OTT content creation', 'Talent management', 'Global distribution networks']
+      description: 'Anand Cinemaz develops films that aim to entertain and inspire, bringing artistic integrity, modern storytelling and meaningful social messages to the screen.',
+      specialties: ['Meaningful film production', 'Modern storytelling', 'Artistic integrity', 'Stories with social purpose']
     },
     {
       name: 'Anand Daiiryz',
