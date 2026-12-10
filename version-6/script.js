@@ -3,62 +3,62 @@
     {
       name: 'Anand Infra.',
       quote: '“Building The Nation\'s Backbone”',
-      description: "Anand Infra is the cornerstone of the Group's physical development initiatives, focused on large-scale infrastructure for public and private sectors.",
+      description: 'Anand Infra brings disciplined planning and durable engineering to townships, utilities and large public and private works.',
       specialties: ['Large-scale township planning', 'Public and private sector utilities', 'Heavy civil engineering', 'Sustainable urban development']
     },
     {
       name: 'Anand Realtyy',
       quote: '“The Steel and Soul of Building”',
-      description: 'Anand Realtyy combines document scrutiny, construction standards, modern design, and Scientific Vastu principles to create balanced, future-ready spaces.',
+      description: 'Anand Realtyy brings careful legal scrutiny, strong construction standards and Vastu-informed design to residential, commercial and industrial spaces.',
       specialties: ['Residential and commercial projects', 'Industrial structures and warehousing', 'Seven-stage legal scrutiny', 'Vastu-compliant architecture']
     },
     {
       name: 'Anand Cinemaz',
       quote: '“Stories That Shape Society”',
-      description: 'A production house focused on cinema and content that pairs entertainment with social messages for theatrical audiences and streaming platforms.',
+      description: 'Anand Cinemaz develops films and OTT stories that pair entertainment with social meaning, backed by ambitious production and talent development.',
       specialties: ['Feature film production', 'OTT content creation', 'Talent management', 'Global distribution networks']
     },
     {
       name: 'Anand Daiiryz',
       quote: '“Purity Delivered Home”',
-      description: 'A dairy home delivery initiative connecting rural farms with urban households through fresh products, hygiene standards, and cold-chain logistics.',
+      description: 'Anand Daiiryz connects rural dairy farms with urban households through a home-delivery model built around freshness, hygiene and cold-chain care.',
       specialties: ['Farm-to-home delivery', 'Cold-chain logistics', 'Organic milk products', 'Daily subscription models']
     },
     {
       name: 'Anand Pharmax',
       quote: '“The Backbone of Global Healthcare”',
-      description: 'The original profile outlines medicines, APIs, and pharmaceutical supply chains. A later Anand Pharma brief adds a vision for faster, more transparent access to medicines.',
-      specialties: ['Generic medicines and APIs', 'Quality-focused supply chains', 'Transparent medicine choices (concept)', 'Timely doorstep access (vision)']
+      description: 'Anand Pharmax focuses on generic medicines, bulk drugs and active pharmaceutical ingredients, with precision and purity at the centre of its manufacturing vision.',
+      specialties: ['Generic medicine and bulk-drug production', 'Chemical synthesis and APIs', 'Yield quality and API purity', 'Pharmaceutical manufacturing and supply chains']
     },
     {
       name: 'Anand Food',
       quote: '“The Taste of Tradition”',
-      description: 'Anand Food explores Indian culinary heritage. The newer food brief introduces AmruthDhan for sourced buffalo milk and FamAdda for regional specialties from their places of origin.',
-      specialties: ['AmruthDhan: buffalo milk', 'FamAdda: regional food curation', 'Source-led authenticity', 'Freshness and quality']
+      description: 'Anand Food brings traditional flavours and regional delicacies together, with careful sourcing that protects the character of each place of origin.',
+      specialties: ['Traditional food consolidation', 'Regional delicacy sourcing', 'Heritage culinary curation', 'Authentic flavour preservation']
     },
     {
       name: 'Anand Elitiest Services',
       quote: '“Exclusive Service for the Elite”',
-      description: 'The core profile describes bespoke hospitality and security. Additional service briefs explore Anand Yatra, Anand Celebrity Service, and Anand Lockers as adjacent ideas.',
-      specialties: ['Travel planning and itineraries', 'Discreet celebrity travel support', 'Private storage concept', 'Concierge coordination']
+      description: 'Anand Elitiest Services brings travel planning, hospitality, security and privacy together for celebrities, influencers and political figures travelling away from home.',
+      specialties: ['VIP security and protocol', 'Luxury concierge services', 'Event management', 'Privacy and confidentiality']
     },
     {
       name: 'Anand Tech',
       quote: '“Innovating the Future”',
-      description: 'Software and automation interests now sit alongside an Anand Technology & Safety concept for safer travel through sensing, readiness checks, alerts, and coordinated response.',
-      specialties: ['AI and automation', 'Vehicle safety monitoring concept', 'Driver readiness and alerts', 'Emergency response coordination']
+      description: 'Anand Tech develops software, automation and integrated technology products designed to solve practical problems for businesses and consumers.',
+      specialties: ['AI and automation solutions', 'Software engineering', 'Product development', 'Technology consultancy']
     },
     {
       name: "Anand Impex's",
       quote: '“Connecting Global Markets”',
-      description: 'The newer imports and exports brief expands the original trade interest with global sourcing, cross-border movement, and national distribution.',
-      specialties: ['International exports', 'Global imports and sourcing', 'National distribution', 'Trade documentation and logistics']
+      description: "Anand Impex's connects Indian and international markets through import and export management, customs, supply chains and cross-border logistics.",
+      specialties: ['Import and export management', 'Customs and compliance', 'Global supply chains', 'International trade logistics']
     },
     {
       name: 'Anand Capital.',
       quote: '“Fueling Growth & Prosperity Globally”',
-      description: 'The original Capital vertical centers on long-term investment. Later notes outline possible wealth consultancy, lending, and share broking services.',
-      specialties: ['Strategic capital allocation', 'Wealth consultancy concept', 'NBFC lending concept', 'Share broking concept']
+      description: 'Anand Capital centres on investment management, corporate finance and strategic capital allocation, with long-term value creation guiding its approach.',
+      specialties: ['Investment management', 'Corporate finance', 'Asset allocation', 'Strategic funding']
     }
   ];
 
