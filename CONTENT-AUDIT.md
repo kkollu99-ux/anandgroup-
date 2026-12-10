@@ -20,6 +20,8 @@ The ten business panels in Version 6 were also checked against the ten verticals
 
 The opening business fields—realty, infrastructure and cinema production—come from `Untitled document (4).pdf`, pp. 1–3. The founder's name, role, Hyderabad base, leadership values and personal motto come from the supplied biography attachment. The contact address, phone number and email match p. 12 of the company profile.
 
+The main landing page now follows `Untitled document (4).pdf` for its company belief, the three starting fields, the Realtyy/Infra/Cinemaz summaries, the *Dharmo Rakshati Rakshitah* motto, and the vision and mission. Its achievements paragraph is not turned into numerical claims or named case studies because the PDF does not provide project-level evidence. The founder identification and contact details come from the biography and company profile as noted above. The 29/29 score above measures the portfolio entries; it is not a word-for-word score for the new main page.
+
 ## Wording decisions
 
 - Public copy now leads with leadership, quality, integrity and the purpose of each venture. It no longer tells visitors to read the corporate profile or additional briefs.

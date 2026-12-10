@@ -99,6 +99,13 @@
     });
   });
 
+  function selectLinkedSector() {
+    const match = window.location.hash.match(/^#sector-tab-(\d)$/);
+    if (match) selectSector(Number(match[1]));
+  }
+  selectLinkedSector();
+  window.addEventListener('hashchange', selectLinkedSector);
+
   const menu = document.querySelector('.menu-button');
   const nav = document.querySelector('.main-nav');
   menu.addEventListener('click', () => {
