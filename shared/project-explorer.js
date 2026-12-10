@@ -16,7 +16,7 @@
     { id: 'awards', name: 'Anand Awards', lane: 'culture', field: 'Culture & experience', stage: 'Project brief', summary: 'A platform for recognizing work that makes an impact.', brief: 'The awards initiative aims to celebrate achievement across sectors and encourage excellence through thoughtful recognition events.', details: ['Business and entrepreneurship', 'Pharma and healthcare', 'Film and entertainment', 'Other change-makers and organizations'] },
     { id: 'devocation', name: 'Anand Devocation', lane: 'culture', field: 'Culture & experience', stage: 'Project brief', summary: 'Pilgrimages informed by place, history, and ritual.', brief: 'The Devocation concept combines travel planning with guidance about sacred destinations, temple history, rituals, and local culture.', details: ['Curated journeys to sacred destinations', 'Temple history, rituals, and traditions', 'Themed experiences reflecting each site', 'Stay information and culturally inspired amenities'] },
 
-    { id: 'amruthdhan', name: 'AmruthDhan', lane: 'food', field: 'Food & care', stage: 'Project brief', summary: 'A buffalo-milk concept built around freshness and source.', brief: 'The Anand Foods brief presents AmruthDhan as a milk division focused on genuine buffalo milk, trusted farms, quality checks, and a careful farm-to-home supply chain.', details: ['Buffalo milk sourced from trusted dairy farms', 'Quality checks at each stage', 'A no-additives product vision', 'Freshness from farm to household'] },
+    { id: 'amruthdhan', name: 'AmruthDhan', lane: 'food', field: 'Food & care', stage: 'Food brief', summary: 'A milk division built around pure buffalo milk.', brief: 'The Anand Foods brief presents AmruthDhan as a milk division focused on genuine buffalo milk, trusted farms, quality checks, and a careful farm-to-home supply chain.', details: ['Buffalo milk sourced from trusted dairy farms', 'Quality checks at each stage', 'A no-additives product vision', 'Freshness from farm to household'] },
     { id: 'famadda', name: 'FamAdda', lane: 'food', field: 'Food & care', stage: 'Project brief', summary: 'Regional foods brought together through their makers.', brief: 'FamAdda is a pan-India food concept that seeks out sweets, namkeens, snacks, and other specialties from the places and shops where they are known.', details: ['Direct sourcing from original shops and cities', 'Packaging designed to preserve taste and aroma', 'Sweets from Bengal and namkeens from Rajasthan', 'Snacks and specialties from Andhra, Telangana, Maharashtra, Tamil Nadu, Kerala, and beyond'] },
     { id: 'pharma', name: 'Anand Pharma', lane: 'food', field: 'Food & care', stage: 'Vision concept', summary: 'A vision for faster, clearer medicine access.', brief: 'The Pharma brief proposes a technology-led medicine platform. Its 15-minute doorstep goal is an aspiration in the document, not a current delivery guarantee.', details: ['Vision for timely doorstep access to genuine medicines', 'Equivalent medicines across trusted brands', 'Transparent pricing and informed choice', 'Licensed-pharmacy expertise and logistics in the proposed model'] },
 
@@ -32,10 +32,41 @@
 
     { id: 'youth', name: 'Anand Youth', lane: 'community', field: 'Service & society', stage: 'Community brief', summary: 'Youth-led work for people, animals, and the environment.', brief: 'The Anand Youth brief describes practical community programs, from planting trees to helping people during emergencies and disasters.', details: ['Tree planting and free plant distribution', 'Drinking-water and meal support', 'Clothing collection, restoration, and basic medical aid', 'Dignified last rites, reflective belts for stray animals, and calamity relief'] },
     { id: 'seva', name: 'Anand Seva Trust', lane: 'community', field: 'Service & society', stage: 'Community brief', summary: 'Education, care, and steady guidance for vulnerable families.', brief: 'The Seva Trust brief focuses on children, young adults, and families who need stability, learning opportunities, emotional support, and a safer path forward.', details: ['Academic and quality-education support', 'Skill and value-based learning', 'Counselling and moral guidance', 'Care for families facing difficult circumstances'] },
-    { id: 'maa-sena', name: 'MAA SENA', lane: 'community', field: 'Service & society', stage: 'Community brief', summary: 'Sharing Vedic knowledge and spiritual tradition.', brief: 'The Anand Religious Trust brief describes MAA SENA as a way to preserve Sanatan Dharma teachings and guide devotees through traditional practices.', details: ['Vedic knowledge and heritage education', 'Havan and pooja guided by birth-chart traditions', 'Rituals performed in a devotee’s name and Gotram', 'Remote participation links described in the brief'] },
+    { id: 'maa-sena', name: 'Anand Religious Trust (MAA SENA)', lane: 'community', field: 'Service & society', stage: 'Community brief', summary: 'Sharing Vedic knowledge and spiritual tradition.', brief: 'The Anand Religious Trust brief describes MAA SENA as an initiative to preserve Sanatan Dharma teachings and guide devotees through traditional practices.', details: ['Vedic knowledge and heritage education', 'Havan and pooja guided by birth-chart traditions', 'Rituals performed in a devotee’s name and Gotram', 'Remote participation links described in the brief'] },
 
     { id: 'safety-system', name: 'Bus Safety Ecosystem', lane: 'safety', field: 'Safety blueprint', stage: 'Storyboard concept', summary: 'Seven connected layers around a safer bus journey.', brief: 'The safety PDF is a storyboard, not evidence of a live operating system. It connects vehicle and driver checks, passenger information, fire readiness, emergency response, compliance, and a control-room concept.', details: ['Designed around recurring accident risks identified in the storyboard', 'Readiness checks before each trip', 'Passenger guidance during a journey', 'Coordinated support if an incident occurs'] }
   ];
+
+  // Navigation groups describe subject matter, not legal ownership or operating status.
+  // Anand Imports & Exports is folded into the Impex brief; repeated draft names appear once.
+  const contentGroups = [
+    { title: 'Built environment', description: 'Land, structures and the infrastructure that connects them.', core: ['infra', 'realty'], related: [] },
+    { title: 'Film & media', description: 'Cinema, live experiences, stories and recognition.', core: ['cinemaz'], related: ['events', 'media', 'awards'] },
+    { title: 'Food & dairy', description: 'Everyday essentials and regional flavours.', core: ['daiiryz', 'food'], related: ['amruthdhan', 'famadda'] },
+    { title: 'Healthcare', description: 'Manufacturing and a separate idea for medicine access.', core: ['pharmax'], related: ['pharma'] },
+    { title: 'Technology & safety', description: 'Digital products and ideas for safer travel.', core: ['tech'], related: ['technology-safety', 'safety-system'] },
+    { title: 'Trade & logistics', description: 'International commerce and careful parcel movement.', core: ['impex'], related: ['shipping'] },
+    { title: 'Finance', description: 'Capital, planning, lending and market access.', core: ['capital'], related: ['wealth', 'nbfc', 'broking'] },
+    { title: 'Travel & services', description: 'Journeys, private support and secure storage.', core: ['elitiest'], related: ['celebrity', 'yatra', 'devocation', 'lockers'] },
+    { title: 'Community', description: 'Youth service, family support and spiritual tradition.', core: [], related: ['youth', 'seva', 'maa-sena'] }
+  ];
+
+  const brandIds = new Set(['amruthdhan', 'famadda']);
+  const initiativeIds = new Set(['awards', 'youth', 'seva', 'maa-sena']);
+  const kindOf = project => project.lane === 'core' ? 'vertical' : brandIds.has(project.id) ? 'brand'
+    : initiativeIds.has(project.id) ? 'initiative' : project.id === 'safety-system' ? 'blueprint' : 'service';
+  const kindLabels = { vertical: 'Profile vertical', service: 'Service brief', brand: 'Food name', initiative: 'Initiative', blueprint: 'Storyboard' };
+  const typeLabelOf = project => project.id === 'amruthdhan' ? 'Milk division' : project.id === 'famadda' ? 'Food concept' : kindLabels[kindOf(project)];
+  const sourceById = {
+    infra: 'Company profile 2026; company introduction', realty: 'Company profile 2026; company introduction', cinemaz: 'Company profile 2026; company introduction',
+    daiiryz: 'Company profile 2026', pharmax: 'Company profile 2026', food: 'Company profile 2026; Anand Foods brief',
+    elitiest: 'Company profile 2026', tech: 'Company profile 2026', impex: 'Company profile 2026; Imports & Exports brief', capital: 'Company profile 2026',
+    events: 'Events, Media & Awards brief', media: 'Events, Media & Awards brief', awards: 'Events, Media & Awards brief', devocation: 'Events, Media & Awards brief',
+    amruthdhan: 'Anand Foods brief', famadda: 'Anand Foods brief', pharma: 'Anand Pharma brief',
+    shipping: 'Shipping, finance & youth brief', yatra: 'Travel & services brief', celebrity: 'Travel & services brief', lockers: 'Travel & services brief',
+    'technology-safety': 'Technology & Safety brief', wealth: 'Two wealth consultancy briefs', nbfc: 'Shipping, finance & youth brief', broking: 'Travel & services brief',
+    youth: 'Shipping, finance & youth brief', seva: 'Community trusts brief', 'maa-sena': 'Community trusts brief', 'safety-system': 'Bus safety storyboard'
+  };
 
   const safetySteps = [
     { name: 'Bus fitness', problem: 'Mechanical or electrical faults can go unnoticed.', response: 'A pre-trip check of brakes, tyres, wiring, engine, and structural condition.' },
@@ -48,12 +79,17 @@
   ];
 
   const filters = [
-    ['featured', 'Featured'], ['all', 'All projects'], ['core', 'Core verticals'], ['culture', 'Culture'],
-    ['food', 'Food & care'], ['movement', 'Movement'], ['finance', 'Finance'], ['community', 'Community'], ['safety', 'Safety']
+    ['featured', 'Featured'], ['all', 'All entries'], ['vertical', 'Profile verticals'], ['service', 'Service briefs'],
+    ['brand', 'Food names'], ['initiative', 'Initiatives'], ['blueprint', 'Storyboard']
   ];
   const featured = new Set(['realty', 'cinemaz', 'events', 'amruthdhan', 'shipping', 'technology-safety', 'youth', 'safety-system']);
   const byId = new Map(projects.map(project => [project.id, project]));
   const byName = new Map(projects.map(project => [project.name.toLowerCase(), project.id]));
+  const areaOf = id => contentGroups.find(group => [...group.core, ...group.related].includes(id))?.title || 'Group brief';
+  byName.set('maa sena', 'maa-sena');
+  byName.set('anand religious trust', 'maa-sena');
+  byName.set('anand imports & exports', 'impex');
+  byName.set('anand foods', 'food');
   const make = (tag, className, text) => {
     const node = document.createElement(tag);
     if (className) node.className = className;
@@ -66,7 +102,7 @@
   dialog.setAttribute('role', 'dialog');
   dialog.setAttribute('aria-modal', 'true');
   dialog.setAttribute('aria-labelledby', 'project-dialog-title');
-  dialog.innerHTML = '<div class="pd-shell"><button class="pd-close" type="button" aria-label="Close project brief">×</button><div class="pd-top"><span class="pd-index"></span><span class="pd-stage"></span></div><div class="pd-main"><div><span class="pd-field"></span><h2 id="project-dialog-title"></h2><p class="pd-summary"></p></div><div class="pd-copy"><span class="pd-label">THE PROJECT BRIEF</span><p class="pd-brief"></p></div></div><div class="pd-details"><span class="pd-label">IN FOCUS</span><ul></ul></div><div class="pd-safety" hidden><span class="pd-label">SEVEN CONNECTED SAFETY LAYERS</span><div class="pd-step-buttons" role="tablist" aria-label="Safety blueprint steps"></div><div class="pd-step-panel" id="pd-step-panel" role="tabpanel"></div></div><p class="pd-foot">Content adapted from the supplied Anand Group profile and project briefs. Concept descriptions do not confirm operating status.</p></div>';
+  dialog.innerHTML = '<div class="pd-shell"><button class="pd-close" type="button" aria-label="Close document brief">×</button><div class="pd-top"><span class="pd-index"></span><span class="pd-stage"></span></div><div class="pd-main"><div><span class="pd-field"></span><h2 id="project-dialog-title"></h2><p class="pd-summary"></p></div><div class="pd-copy"><span class="pd-label">WHAT THE DOCUMENT DESCRIBES</span><p class="pd-brief"></p></div></div><div class="pd-details"><span class="pd-label">IN FOCUS</span><ul></ul></div><div class="pd-safety" hidden><span class="pd-label">SEVEN CONNECTED SAFETY LAYERS</span><div class="pd-step-buttons" role="tablist" aria-label="Safety blueprint steps"></div><div class="pd-step-panel" id="pd-step-panel" role="tabpanel"></div></div><div class="pd-related" hidden><span class="pd-label">MORE IN THIS AREA</span><div class="pd-related-links"></div></div><p class="pd-foot"></p></div>';
   document.body.append(dialog);
   const closeButton = dialog.querySelector('.pd-close');
   let returnFocus;
@@ -117,15 +153,35 @@
   function openProject(id, theme = '') {
     const project = byId.get(id);
     if (!project) return;
-    returnFocus = document.activeElement;
+    if (dialog.hidden) returnFocus = document.activeElement;
     dialog.className = 'project-dialog' + (theme ? ` project-dialog-${theme}` : '');
     dialog.querySelector('.pd-index').textContent = `${String(projects.indexOf(project) + 1).padStart(2, '0')} / ${String(projects.length).padStart(2, '0')}`;
-    dialog.querySelector('.pd-stage').textContent = project.stage;
-    dialog.querySelector('.pd-field').textContent = project.field;
+    dialog.querySelector('.pd-stage').textContent = typeLabelOf(project);
+    dialog.querySelector('.pd-field').textContent = areaOf(id);
     dialog.querySelector('h2').textContent = project.name;
     dialog.querySelector('.pd-summary').textContent = project.summary;
     dialog.querySelector('.pd-brief').textContent = project.brief;
     dialog.querySelector('.pd-details ul').replaceChildren(...project.details.map(item => make('li', '', item)));
+    const group = contentGroups.find(item => [...item.core, ...item.related].includes(id));
+    const related = dialog.querySelector('.pd-related');
+    const siblings = group ? [...group.core, ...group.related].filter(otherId => otherId !== id) : [];
+    related.hidden = siblings.length === 0;
+    related.querySelector('.pd-related-links').replaceChildren(...siblings.map(otherId => {
+      const other = byId.get(otherId);
+      const button = make('button', '', `${other.name} ↗`);
+      button.type = 'button';
+      button.addEventListener('click', () => openProject(otherId, theme));
+      return button;
+    }));
+    const namingNotes = {
+      impex: 'A later brief calls this Anand Imports & Exports.',
+      food: 'The food brief uses the name Anand Foods.',
+      amruthdhan: 'The food brief calls this a division of Anand Foods; its relation to Anand Daiiryz is not specified.',
+      pharmax: 'Anand Pharma is a separate name for a medicine-delivery idea; the documents do not define its legal relationship to Pharmax.',
+      pharma: 'The company profile describes Anand Pharmax as manufacturing; the documents do not define its legal relationship to this delivery idea.',
+      'safety-system': 'This entry comes from a storyboard, not a record of an operating system.'
+    };
+    dialog.querySelector('.pd-foot').textContent = `Source: ${sourceById[id]}. ${namingNotes[id] || ''} These descriptions do not establish registration, licensing or operating status.`;
     const safety = dialog.querySelector('.pd-safety');
     safety.hidden = id !== 'safety-system';
     if (id === 'safety-system') {
@@ -147,17 +203,79 @@
     closeButton.focus();
   }
 
+  function buildContentMap(theme = '') {
+    const map = make('section', 'portfolio-map');
+    map.id = 'content-map';
+    map.setAttribute('aria-labelledby', 'portfolio-map-title');
+
+    const head = make('div', 'pm-head');
+    const intro = make('div', 'pm-intro');
+    intro.append(make('span', 'pm-kicker', 'ANAND GROUP / DOCUMENT CONTENT MAP'));
+    const title = make('h3', '', 'One group.');
+    title.id = 'portfolio-map-title';
+    title.append(document.createElement('br'), make('em', '', 'Connected directions.'));
+    intro.append(title, make('p', '', 'Start with the ten verticals named in the corporate profile. Explore related services, brands and initiatives from the additional briefs.'),
+      make('p', 'pm-origins', 'THE BEGINNING / REALTY · INFRASTRUCTURE · CINEMA PRODUCTION'));
+    const parent = make('div', 'pm-parent');
+    parent.append(make('span', '', 'PARENT GROUP NAMED IN THE DOCUMENTS'), make('strong', '', 'Anand Group INTL PVT. LTD.'),
+      make('p', '', 'The relationships below organise the documents by subject. They do not establish separate legal entities or operating status.'));
+    head.append(intro, parent);
+
+    const counts = make('div', 'pm-counts');
+    [
+      ['10', 'Profile verticals'], ['12', 'Service briefs'], ['02', 'Food names'],
+      ['04', 'Initiatives'], ['01', 'Safety storyboard']
+    ].forEach(([value, label]) => {
+      const item = make('div', 'pm-count');
+      item.append(make('strong', '', value), make('span', '', label));
+      counts.append(item);
+    });
+
+    const groups = make('div', 'pm-groups');
+    contentGroups.forEach((group, index) => {
+      const card = make('article', 'pm-group');
+      const top = make('div', 'pm-group-top');
+      top.append(make('span', '', String(index + 1).padStart(2, '0') + ' / 09'),
+        make('span', '', `${group.core.length} PROFILE · ${group.related.length} RELATED`));
+      card.append(top, make('h4', '', group.title), make('p', 'pm-group-description', group.description));
+      [
+        ['FROM THE CORPORATE PROFILE', group.core],
+        [group.title === 'Community' ? 'COMMUNITY INITIATIVES' : 'RELATED DOCUMENT BRIEFS', group.related]
+      ].forEach(([label, ids]) => {
+        if (!ids.length) return;
+        const block = make('div', 'pm-block');
+        block.append(make('span', 'pm-block-label', label));
+        const entries = make('div', 'pm-entries');
+        ids.forEach(id => {
+          const project = byId.get(id);
+          const button = make('button', 'pm-entry');
+          button.type = 'button';
+          button.setAttribute('aria-label', `Read the ${project.name} document brief`);
+          button.append(make('span', 'pm-entry-name', project.name), make('span', 'pm-entry-type', typeLabelOf(project)), make('span', 'pm-entry-arrow', '↗'));
+          button.addEventListener('click', () => openProject(id, theme));
+          entries.append(button);
+        });
+        block.append(entries);
+        card.append(block);
+      });
+      groups.append(card);
+    });
+    const foot = make('p', 'pm-foot', 'Names repeated in multiple briefs appear once. “Anand Imports & Exports” is included with Anand Impex’s. Related names remain separate when the documents do not define their relationship.');
+    map.append(head, counts, groups, foot);
+    return map;
+  }
+
   function buildAtlas(section) {
     const theme = [...section.classList].find(name => name.startsWith('agx-v'))?.slice(4) || '';
     const atlas = make('div', 'project-atlas');
     const top = make('div', 'atlas-top');
     const titleBlock = make('div', 'atlas-title-block');
-    titleBlock.append(make('span', 'atlas-eyebrow', 'PROJECT ATLAS / EXPLORE THE BRIEFS'), make('h3', '', 'Open a project. See the idea.'));
-    const intro = make('p', '', 'Browse the core ventures and new briefs. Select any project for its vision, specific work, and source context.');
+    titleBlock.append(make('span', 'atlas-eyebrow', 'DOCUMENT INDEX / EXPLORE THE BRIEFS'), make('h3', '', 'Open a name. Explore the detail.'));
+    const intro = make('p', '', 'Browse by document type, then open any entry for its described scope, source and related names.');
     top.append(titleBlock, intro);
     const filterBar = make('div', 'atlas-filters');
     filterBar.setAttribute('role', 'group');
-    filterBar.setAttribute('aria-label', 'Filter projects');
+    filterBar.setAttribute('aria-label', 'Filter document entries');
     const count = make('p', 'atlas-count');
     count.setAttribute('aria-live', 'polite');
     const grid = make('div', 'atlas-grid');
@@ -170,16 +288,16 @@
     controls.append(previous, next);
     let selected = 'featured';
     function render() {
-      const shown = projects.filter(project => selected === 'featured' ? featured.has(project.id) : selected === 'all' || selected === project.lane);
-      count.textContent = `${String(shown.length).padStart(2, '0')} PROJECT BRIEFS · SELECT ONE TO EXPLORE`;
+      const shown = projects.filter(project => selected === 'featured' ? featured.has(project.id) : selected === 'all' || selected === kindOf(project));
+      count.textContent = `${String(shown.length).padStart(2, '0')} DOCUMENT ENTRIES · SELECT ONE TO EXPLORE`;
       filterBar.querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === selected)));
       grid.replaceChildren(...shown.map((project, i) => {
         const button = make('button', 'atlas-card');
         button.type = 'button';
-        button.setAttribute('aria-label', `Open ${project.name} project brief`);
+        button.setAttribute('aria-label', `Open ${project.name} document brief`);
         button.dataset.lane = project.lane;
         button.append(make('span', 'atlas-card-no', String(i + 1).padStart(2, '0')),
-          make('span', 'atlas-card-field', project.field), make('strong', 'atlas-card-name', project.name),
+          make('span', 'atlas-card-field', `${typeLabelOf(project)} · ${areaOf(project.id)}`), make('strong', 'atlas-card-name', project.name),
           make('span', 'atlas-card-summary', project.summary), make('span', 'atlas-card-open', 'OPEN BRIEF ↗'));
         button.addEventListener('click', () => openProject(project.id, theme));
         return button;
@@ -194,12 +312,18 @@
       filterBar.append(button);
     });
     atlas.append(top, filterBar, count, grid, controls);
-    section.querySelector('.agx-heading').after(atlas);
+    section.querySelector('.agx-heading').after(buildContentMap(theme), atlas);
     section.classList.add('is-interactive');
     render();
   }
 
   document.querySelectorAll('.agx').forEach(buildAtlas);
+
+  const horizonHeading = document.querySelector('#horizons .horizon-heading');
+  if (horizonHeading) {
+    horizonHeading.after(buildContentMap('v6'));
+    horizonHeading.closest('#horizons').classList.add('is-mapped');
+  }
 
   document.querySelectorAll('.venture').forEach(article => {
     const title = article.querySelector('h3, strong');
