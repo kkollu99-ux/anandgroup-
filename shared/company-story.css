@@ -24,6 +24,10 @@
 .cs-business { display: flex; flex-direction: column; min-width: 0; min-height: 350px; padding: clamp(27px, 3vw, 44px); border: 1px solid var(--cs-line); background: var(--cs-panel); }
 .cs-business h3 { margin-top: auto; font: 700 clamp(32px, 3.1vw, 48px)/1.04 var(--cs-business-display, var(--cs-display, var(--display, Georgia, serif))); letter-spacing: -.035em; }
 .cs-business p { margin-top: 18px; color: var(--cs-muted); font: 400 14px/1.7 var(--body, sans-serif); }
+.cs-detail { align-self: flex-start; margin-top: 22px; padding: 0 0 7px; border: 0; border-bottom: 1px solid var(--cs-gold); color: var(--cs-ink); background: transparent; font: 500 10px/1.5 var(--mono, monospace); letter-spacing: .09em; text-transform: uppercase; cursor: pointer; }
+.cs-detail span { margin-left: 6px; color: var(--cs-gold); }
+.cs-detail:hover { color: var(--cs-gold); }
+.cs-detail:focus-visible { outline: 2px solid var(--cs-gold); outline-offset: 4px; }
 .cs-bottom { display: grid; grid-template-columns: 1.2fr .8fr; gap: 15px; margin-top: 15px; }
 .cs-ethos, .cs-milestone { min-width: 0; padding: clamp(27px, 3vw, 44px); border: 1px solid var(--cs-line); }
 .cs-ethos { background: #e9dfcb; }
@@ -78,13 +82,14 @@
 .cs-vision h3 { margin-top: 19px; font: 700 28px/1.1 var(--display, sans-serif); }
 .cs-vision p { margin-top: 13px; color: var(--cs-muted); font: 400 14px/1.7 var(--body, sans-serif); }
 
-/* Version 6: an architectural brief before the ten verticals. */
+/* Version 6: an architectural brief for the three founding fields. */
 .company-story-6 { --cs-display: var(--display, sans-serif); --cs-business-display: var(--display, sans-serif); --cs-serif: var(--quote, Georgia, serif); background: #e7e4dc; }
 .company-story-6 .cs-header h2 { font-size: clamp(73px, 8vw, 126px); line-height: .85; text-transform: uppercase; }
 .company-story-6 .cs-business { min-height: 390px; background: #f9f6ef; border-top: 5px solid var(--cs-gold); }
 .company-story-6 .cs-business h3 { font-size: clamp(39px, 3.5vw, 58px); text-transform: uppercase; }
 .company-story-6 .cs-ethos { background: #d8c49b; }
 .company-story-6 .cs-milestone { background: #f9f6ef; }
+.company-story-3 .cs-detail, .company-story-5 .cs-detail { grid-column: 2 / -1; }
 
 @media (max-width: 900px) {
   .cs-header { grid-template-columns: 1fr; gap: 22px; }
@@ -104,6 +109,7 @@
   .company-story-3 .cs-business, .company-story-5 .cs-business { grid-template-columns: 1fr; gap: 9px; padding: 25px 0; }
   .company-story-3 .cs-business h3, .company-story-5 .cs-business h3 { margin-top: 5px; }
   .company-story-3 .cs-business p, .company-story-5 .cs-business p { margin-top: 3px; }
+  .company-story-3 .cs-detail, .company-story-5 .cs-detail { grid-column: 1; }
   .company-story-4 .cs-businesses { grid-auto-columns: minmax(280px, 88%); }
   .company-story-4 .cs-business { min-height: 350px; }
   .company-story-4 .cs-swipe-note { display: block; margin: 6px 0 20px; color: var(--cs-gold); font: 500 10px/1.5 var(--mono, monospace); letter-spacing: .1em; }

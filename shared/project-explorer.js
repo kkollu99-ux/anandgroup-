@@ -299,6 +299,14 @@
 
   document.querySelectorAll('.agx').forEach(buildAtlas);
 
+  document.querySelectorAll('.cs-detail').forEach(button => {
+    button.addEventListener('click', () => {
+      const version = [...button.closest('.company-story').classList]
+        .find(name => name.startsWith('company-story-'))?.split('-').pop() || '';
+      openProject(button.dataset.project, version ? `v${version}` : '');
+    });
+  });
+
   const horizonHeading = document.querySelector('#horizons .horizon-heading');
   if (horizonHeading) {
     horizonHeading.after(buildContentMap('v6'));

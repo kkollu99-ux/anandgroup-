@@ -4,7 +4,7 @@
 
 **29 of 29 portfolio entries (100%) have a matching name and core subject in the supplied documents.** This score tests whether each website entry is traceable to the supplied material after repeated names are consolidated. It does not mean the website repeats every paragraph of the PDFs or that its prose is verbatim.
 
-The ten business panels in Version 6 were also checked against the ten verticals in the corporate profile. Six panels previously mixed a vertical with a later idea: Pharmax/Pharma, Food/FamAdda and AmruthDhan, Elitiest/Celebrity Service and other services, Tech/Technology & Safety, IMPEX'S/Imports & Exports, and Capital/Wealth Consultancy and financial concepts. Their descriptions and specialty lists now stay within the scope of their named vertical. Related ideas remain available separately in the group map.
+The former ten business panels in Version 6 were checked against the ten verticals in the corporate profile before being removed from the main page at the user's direction. Six panels previously mixed a vertical with a later idea: Pharmax/Pharma, Food/FamAdda and AmruthDhan, Elitiest/Celebrity Service and other services, Tech/Technology & Safety, IMPEX'S/Imports & Exports, and Capital/Wealth Consultancy and financial concepts. Their descriptions and specialty lists now stay within the scope of their named vertical. Related ideas remain available separately in the group map.
 
 ## Source trace
 
@@ -22,7 +22,7 @@ The opening business fields—realty, infrastructure and cinema production—com
 
 The main landing page now follows `Untitled document (4).pdf` for its company belief, the three starting fields, the Realtyy/Infra/Cinemaz summaries, the *Dharmo Rakshati Rakshitah* motto, and the vision and mission. Its achievements paragraph is not turned into numerical claims or named case studies because the PDF does not provide project-level evidence. The founder identification and contact details come from the biography and company profile as noted above. The 29/29 score above measures the portfolio entries; it is not a word-for-word score for the new main page.
 
-All five website versions now carry that company belief, the three founding business descriptions, the motto and its meaning, and the Group's milestone summary in their own layouts. Versions 1, 3, 4 and 6 have their visible vision and mission copy aligned to this PDF; Version 5 has a new vision and mission block. The three Version 6 tabs and their shared project popups use the same source-based scope. The PDF's opening checklist mentions photos, case studies, awards and social links, but supplies no official photos, named case studies or awards, or verified social URLs. Illustrative founder portraits remain labeled as such; no missing evidence has been invented.
+All five website versions now carry that company belief, the three founding business descriptions, the motto and its meaning, and the Group's milestone summary in their own layouts. Versions 1, 3, 4 and 6 have their visible vision and mission copy aligned to this PDF; Version 5 has a new vision and mission block. The three founding-field cards in Version 6 and their shared project popups use the same source-based scope. The PDF's opening checklist mentions photos, case studies, awards and social links, but supplies no official photos, named case studies or awards, or verified social URLs. Illustrative founder portraits remain labeled as such; no missing evidence has been invented.
 
 ## Wording decisions
 
