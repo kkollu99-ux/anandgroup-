@@ -32,7 +32,7 @@ The map contains **29 document entries**: 10 corporate-profile verticals, 12 ser
 
 - **Exact repeats:** Anand Infra, Anand Realtyy, and Anand Cinemaz recur in the company introduction; Anand Wealth Consultancy occurs in two additional briefs. Each is shown once.
 - **Trade wording:** the corporate profile says “Anand IMPEX'S”; a later brief says “Anand Imports & Exports”. Their descriptions cover the same trade activity, so the website puts both descriptions in one entry. The PDFs do not establish whether these are legally identical names.
-- **Food wording:** the corporate profile says “Anand Food”, while the food brief says “Anand Foods”. The website uses the profile name and records the other wording in the detail view.
+- **Food wording:** the corporate profile says “Anand Food”, while the food brief says “Anand Foods”. The website uses the profile name; this written map records the other wording.
 - **Distinct descriptions:** Anand Pharmax describes manufacturing; Anand Pharma describes fast medicine delivery. They remain separate entries. Their legal relationship is unknown.
 - **Related services:** Anand Elitiest Services and Anand Celebrity Service both discuss high-profile travel support. They remain separate entries because the PDFs do not define their relationship.
 - **Milk:** Anand Daiiryz is a profile vertical. The food brief calls AmruthDhan a milk division of Anand Foods. It does not say AmruthDhan belongs to Anand Daiiryz, so the map groups them by subject without making that claim.

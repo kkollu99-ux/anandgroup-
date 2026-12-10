@@ -57,17 +57,6 @@
     : initiativeIds.has(project.id) ? 'initiative' : project.id === 'safety-system' ? 'blueprint' : 'service';
   const kindLabels = { vertical: 'Profile vertical', service: 'Service brief', brand: 'Food name', initiative: 'Initiative', blueprint: 'Storyboard' };
   const typeLabelOf = project => project.id === 'amruthdhan' ? 'Milk division' : project.id === 'famadda' ? 'Food concept' : kindLabels[kindOf(project)];
-  const sourceById = {
-    infra: 'Company profile 2026; company introduction', realty: 'Company profile 2026; company introduction', cinemaz: 'Company profile 2026; company introduction',
-    daiiryz: 'Company profile 2026', pharmax: 'Company profile 2026', food: 'Company profile 2026; Anand Foods brief',
-    elitiest: 'Company profile 2026', tech: 'Company profile 2026', impex: 'Company profile 2026; Imports & Exports brief', capital: 'Company profile 2026',
-    events: 'Events, Media & Awards brief', media: 'Events, Media & Awards brief', awards: 'Events, Media & Awards brief', devocation: 'Events, Media & Awards brief',
-    amruthdhan: 'Anand Foods brief', famadda: 'Anand Foods brief', pharma: 'Anand Pharma brief',
-    shipping: 'Shipping, finance & youth brief', yatra: 'Travel & services brief', celebrity: 'Travel & services brief', lockers: 'Travel & services brief',
-    'technology-safety': 'Technology & Safety brief', wealth: 'Two wealth consultancy briefs', nbfc: 'Shipping, finance & youth brief', broking: 'Travel & services brief',
-    youth: 'Shipping, finance & youth brief', seva: 'Community trusts brief', 'maa-sena': 'Community trusts brief', 'safety-system': 'Bus safety storyboard'
-  };
-
   const safetySteps = [
     { name: 'Bus fitness', problem: 'Mechanical or electrical faults can go unnoticed.', response: 'A pre-trip check of brakes, tyres, wiring, engine, and structural condition.' },
     { name: 'Driver fitness', problem: 'Fatigue, distraction, and impaired driving raise risk.', response: 'The storyboard proposes alcohol checks, alertness screening, and training.' },
@@ -102,7 +91,7 @@
   dialog.setAttribute('role', 'dialog');
   dialog.setAttribute('aria-modal', 'true');
   dialog.setAttribute('aria-labelledby', 'project-dialog-title');
-  dialog.innerHTML = '<div class="pd-shell"><button class="pd-close" type="button" aria-label="Close document brief">×</button><div class="pd-top"><span class="pd-index"></span><span class="pd-stage"></span></div><div class="pd-main"><div><span class="pd-field"></span><h2 id="project-dialog-title"></h2><p class="pd-summary"></p></div><div class="pd-copy"><span class="pd-label">WHAT THE DOCUMENT DESCRIBES</span><p class="pd-brief"></p></div></div><div class="pd-details"><span class="pd-label">IN FOCUS</span><ul></ul></div><div class="pd-safety" hidden><span class="pd-label">SEVEN CONNECTED SAFETY LAYERS</span><div class="pd-step-buttons" role="tablist" aria-label="Safety blueprint steps"></div><div class="pd-step-panel" id="pd-step-panel" role="tabpanel"></div></div><div class="pd-related" hidden><span class="pd-label">MORE IN THIS AREA</span><div class="pd-related-links"></div></div><p class="pd-foot"></p></div>';
+  dialog.innerHTML = '<div class="pd-shell"><button class="pd-close" type="button" aria-label="Close document brief">×</button><div class="pd-top"><span class="pd-index"></span><span class="pd-stage"></span></div><div class="pd-main"><div><span class="pd-field"></span><h2 id="project-dialog-title"></h2><p class="pd-summary"></p></div><div class="pd-copy"><p class="pd-brief"></p></div></div><div class="pd-details"><span class="pd-label">IN FOCUS</span><ul></ul></div><div class="pd-safety" hidden><span class="pd-label">SEVEN CONNECTED SAFETY LAYERS</span><div class="pd-step-buttons" role="tablist" aria-label="Safety blueprint steps"></div><div class="pd-step-panel" id="pd-step-panel" role="tabpanel"></div></div><div class="pd-related" hidden><span class="pd-label">MORE IN THIS AREA</span><div class="pd-related-links"></div></div></div>';
   document.body.append(dialog);
   const closeButton = dialog.querySelector('.pd-close');
   let returnFocus;
@@ -173,15 +162,6 @@
       button.addEventListener('click', () => openProject(otherId, theme));
       return button;
     }));
-    const namingNotes = {
-      impex: 'A later brief calls this Anand Imports & Exports.',
-      food: 'The food brief uses the name Anand Foods.',
-      amruthdhan: 'The food brief calls this a division of Anand Foods; its relation to Anand Daiiryz is not specified.',
-      pharmax: 'Anand Pharma is a separate name for a medicine-delivery idea; the documents do not define its legal relationship to Pharmax.',
-      pharma: 'The company profile describes Anand Pharmax as manufacturing; the documents do not define its legal relationship to this delivery idea.',
-      'safety-system': 'This entry comes from a storyboard, not a record of an operating system.'
-    };
-    dialog.querySelector('.pd-foot').textContent = `Source: ${sourceById[id]}. ${namingNotes[id] || ''} These descriptions do not establish registration, licensing or operating status.`;
     const safety = dialog.querySelector('.pd-safety');
     safety.hidden = id !== 'safety-system';
     if (id === 'safety-system') {
